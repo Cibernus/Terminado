@@ -21,7 +21,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          headerShown: false, // 👈 Esto oculta el título “index” de arriba
+          headerShown: false, 
           tabBarIcon: ({ color, size, focused }) => (
             <View
               style={{
